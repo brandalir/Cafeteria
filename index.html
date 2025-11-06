@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafetería Delicias</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Cafetería Delicias</h1>
+    <button id="cart-btn"><span class="cart-icon">🛒</span> Carrito (<span id="cart-count">0</span>)</button>
+    </header>
+    <main>
+        <h2>Menú</h2>
+        <div id="menu-cards" class="cards-container"></div>
+    </main>
+    <!-- Modal Detalles -->
+    <div id="modal-details" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="modal-info"></div>
+        </div>
+    </div>
+    <!-- Modal Carrito -->
+    <div id="modal-cart" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Carrito de Compras</h2>
+            <div id="cart-items"></div>
+            <div id="cart-total"></div>
+            <button id="confirm-order">Confirmar Pedido</button>
+        </div>
+    </div>
+    <!-- Modal Confirmación -->
+    <div id="modal-confirm" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>¡Pedido Confirmado!</h2>
+            <p>Gracias por tu compra. Tu pedido está en proceso.</p>
+        </div>
+    </div>
+</body>
+</html>
